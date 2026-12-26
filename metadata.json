@@ -1,0 +1,6 @@
+{
+  "name": "iPonto — Todos os iPhones do XR ao 18 Pro Max",
+  "description": "Catálogo completo estilo iPlace com todos os modelos de iPhone, do iPhone XR ao iPhone 18 Pro Max, com seleção de cores, armazenamento, comparador técnico, simulador de troca e sacola de compras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
